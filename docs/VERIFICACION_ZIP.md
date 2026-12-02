@@ -1,0 +1,5 @@
+# Verificación del archivo de entrega
+
+Se genera un ZIP con raíz única `Lectorometro/`. Se abre y se comprueba el CRC de todos los miembros, se extrae en una carpeta vacía y se compara cada archivo extraído con el original. Consulte [`INVENTARIO.txt`](INVENTARIO.txt) para la lista completa. Las entradas incluyen `.github/workflows/build-apk.yml`, `.gitignore`, los dos módulos, los esquemas Room y el Gradle Wrapper oficial. No se incluyen cachés, APK, rutas locales, credenciales, claves de publicación ni metadatos de Git.
+
+El procedimiento es reproducible: ejecute `unzip -t Lectorometro_GitHub_Ready.zip`, extraiga en una carpeta vacía y compruebe que existen `Lectorometro/gradlew`, `Lectorometro/gradlew.bat`, `Lectorometro/gradle/wrapper/gradle-wrapper.jar` y `Lectorometro/.github/workflows/build-apk.yml`. `zipinfo -1` muestra el inventario incluso si su explorador oculta carpetas con punto. El hash oficial del JAR y el comando de compilación se detallan en [`../COMPILACION.md`](../COMPILACION.md).
