@@ -4,10 +4,24 @@
 
 Lectorómetro permite preparar materiales de lectura, cronometrar evaluaciones, revisar el reconocimiento de voz y conservar el progreso de cada estudiante. Funciona sin cuentas, publicidad ni telemetría añadida, y ofrece un modo completamente manual que no necesita micrófono.
 
-[![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)](https://www.android.com/)
-[![Kotlin](https://img.shields.io/badge/Kotlin-2.1.21-7F52FF?logo=kotlin&logoColor=white)](https://kotlinlang.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Build Android APK](https://github.com/pablogherreram/Lectorometro/actions/workflows/build-apk.yml/badge.svg)](https://github.com/pablogherreram/Lectorometro/actions/workflows/build-apk.yml)
+<p align="center">
+  <a href="https://pablogherreram.github.io/Lectorometro/"><strong>🌐 Visitar el sitio oficial</strong></a>
+  ·
+  <a href="https://github.com/pablogherreram/Lectorometro/releases"><strong>📥 Descargar la aplicación</strong></a>
+  ·
+  <a href="https://github.com/pablogherreram/Lectorometro/issues"><strong>🐛 Reportar un problema</strong></a>
+</p>
+
+<p align="center">
+  <a href="https://www.android.com/"><img alt="Android 8.0 o posterior" src="https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white"></a>
+  <a href="https://kotlinlang.org/"><img alt="Kotlin 2.1.21" src="https://img.shields.io/badge/Kotlin-2.1.21-7F52FF?logo=kotlin&logoColor=white"></a>
+  <a href="LICENSE"><img alt="Licencia MIT" src="https://img.shields.io/badge/License-MIT-yellow.svg"></a>
+  <a href="https://github.com/pablogherreram/Lectorometro/actions/workflows/build-apk.yml"><img alt="Estado de compilación del APK" src="https://github.com/pablogherreram/Lectorometro/actions/workflows/build-apk.yml/badge.svg"></a>
+  <a href="https://github.com/pablogherreram/Lectorometro/releases"><img alt="Release v1.0.0" src="https://img.shields.io/badge/Release-v1.0.0-135F53"></a>
+</p>
+
+> [!TIP]
+> Para conocer Lectorómetro de forma visual, sus funciones, privacidad y flujo de trabajo, visita el **[sitio oficial del proyecto](https://pablogherreram.github.io/Lectorometro/)**.
 
 > [!IMPORTANT]
 > El reconocimiento de voz produce sugerencias, no una calificación definitiva. El docente debe revisar y confirmar cada resultado antes de guardarlo.
@@ -38,9 +52,13 @@ Lectorómetro permite preparar materiales de lectura, cronometrar evaluaciones, 
 
 La versión estable más reciente es **Lectorómetro v1.0.0**.
 
-[![Descargar Lectorómetro v1.0.0](https://img.shields.io/badge/Descargar-APK%20v1.0.0-135F53?logo=android&logoColor=white)](https://github.com/pablogherreram/Lectorometro/releases/latest)
+<p align="center">
+  <a href="https://github.com/pablogherreram/Lectorometro/releases">
+    <img alt="Descargar APK v1.0.0" src="https://img.shields.io/badge/Descargar-APK%20v1.0.0-135F53?logo=android&logoColor=white">
+  </a>
+</p>
 
-1. Abre la página de [Releases](https://github.com/pablogherreram/Lectorometro/releases).
+1. Abre las **[Releases oficiales](https://github.com/pablogherreram/Lectorometro/releases)**.
 2. En la versión más reciente, despliega **Assets** si fuera necesario.
 3. Descarga `Lectorometro-v1.0.0.apk`.
 4. Instala el APK en un dispositivo con Android 8.0 o posterior.
@@ -59,10 +77,16 @@ Puedes comprobarlo antes de instalar:
 Get-FileHash .\Lectorometro-v1.0.0.apk -Algorithm SHA256
 ```
 
-**Linux o macOS**
+**Linux**
 
 ```bash
 sha256sum Lectorometro-v1.0.0.apk
+```
+
+**macOS**
+
+```bash
+shasum -a 256 Lectorometro-v1.0.0.apk
 ```
 
 > [!IMPORTANT]
@@ -132,37 +156,39 @@ Si se usan datos reales de estudiantes, especialmente de menores de edad, la ins
 
 ## 🏗️ Arquitectura
 
-El proyecto se divide en dos módulos:
+El proyecto se divide en dos módulos principales:
 
 ```text
 Lectorometro/
 ├── app/      # Android, Compose, Room, PDF, OCR, voz, informes y agenda
 ├── core/     # Métricas, alineación, cronómetro e importación/exportación tabular
-├── docs/     # Formato de datos, inventario y verificación de entrega
+├── docs/     # Sitio de GitHub Pages y documentación complementaria
 └── .github/  # Workflow de compilación y validación
 ```
 
 Tecnologías principales:
 
-- Kotlin y Jetpack Compose con Material 3
-- Room / SQLite y WorkManager
-- Android `PdfRenderer` y PDFBox-Android
-- ML Kit Text Recognition
-- Apache POI para XLS y un lector/escritor XLSX acotado
-- JUnit, AndroidX Test y Compose UI Test
-- Gradle Wrapper y GitHub Actions
+- Kotlin y Jetpack Compose con Material 3.
+- Room / SQLite y WorkManager.
+- Android `PdfRenderer` y PDFBox-Android.
+- ML Kit Text Recognition.
+- Apache POI para XLS y un lector/escritor XLSX acotado.
+- JUnit, AndroidX Test y Compose UI Test.
+- Gradle Wrapper y GitHub Actions.
 
 La descripción detallada de capas, persistencia, agenda y evaluación está en [ARQUITECTURA.md](ARQUITECTURA.md).
 
 ## 🛠️ Compilar localmente
 
-Necesitas JDK 17 y Android SDK 36. En Linux o macOS:
+Necesitas JDK 17 y Android SDK 36.
+
+**Linux o macOS**
 
 ```bash
 ./gradlew --no-daemon :core:test :app:testDebugUnitTest :app:lintDebug :app:assembleDebug
 ```
 
-En Windows:
+**Windows**
 
 ```bat
 gradlew.bat --no-daemon :core:test :app:testDebugUnitTest :app:lintDebug :app:assembleDebug
@@ -208,6 +234,7 @@ Las pruebas instrumentadas aún deben ejecutarse en hardware o emulador. Tambié
 
 ## 📚 Documentación
 
+- [🌐 Sitio oficial](https://pablogherreram.github.io/Lectorometro/): presentación visual y descarga de Lectorómetro.
 - [COMPILACION.md](COMPILACION.md): herramientas, GitHub Actions y firma Release.
 - [ARQUITECTURA.md](ARQUITECTURA.md): capas, métricas, agenda y respaldos.
 - [PRUEBAS.md](PRUEBAS.md): resultados comprobados y cobertura.
@@ -217,7 +244,7 @@ Las pruebas instrumentadas aún deben ejecutarse en hardware o emulador. Tambié
 
 ## 🤝 Contribuir
 
-Los reportes de errores y mejoras son bienvenidos. Al abrir un issue, incluye:
+Los reportes de errores y mejoras son bienvenidos. Al [abrir un issue](https://github.com/pablogherreram/Lectorometro/issues), incluye:
 
 - versión de Android y modelo del dispositivo;
 - pasos para reproducir el problema;
@@ -233,4 +260,9 @@ Distribuido bajo la licencia [MIT](LICENSE). Copyright © 2026 PHDev.
 
 ---
 
-**Lectorómetro** · Cada lectura cuenta.
+<p align="center">
+  <strong>Lectorómetro · Cada lectura cuenta.</strong><br>
+  <a href="https://pablogherreram.github.io/Lectorometro/">Sitio oficial</a> ·
+  <a href="https://github.com/pablogherreram/Lectorometro/releases">Descargar</a> ·
+  <a href="https://github.com/pablogherreram/Lectorometro">Código fuente</a>
+</p>
