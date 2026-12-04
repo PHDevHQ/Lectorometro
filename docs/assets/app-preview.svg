@@ -1,1 +1,83 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 760"><rect x="16" y="8" width="358" height="744" rx="49" fill="#172F29"/><rect x="29" y="23" width="332" height="714" rx="38" fill="#F7F8F2"/><rect x="142" y="33" width="106" height="23" rx="12" fill="#172F29"/><g font-family="system-ui"><path d="M56 87h20M56 94h20M56 101h20" stroke="#172F29" stroke-width="3"/><text x="95" y="101" font-size="18" font-weight="700" fill="#172F29">Lectorómetro</text><text x="54" y="152" font-size="11" font-weight="700" letter-spacing="1" fill="#135F53">AULA · 2 DIC 2026</text><rect x="52" y="172" width="286" height="190" rx="22" fill="#135F53"/><text x="75" y="207" font-size="13" font-weight="700" fill="#E7EFBF">Fluidez lectora</text><text x="75" y="251" font-size="29" font-weight="800" fill="white">Cada lectura</text><text x="75" y="285" font-size="29" font-weight="800" fill="white">cuenta</text><text x="75" y="312" font-size="12" fill="#E4F0E8">Evalúe y consulte el progreso.</text><rect x="75" y="328" width="137" height="41" rx="20" fill="#E7EFBF"/><text x="94" y="353" font-size="12" font-weight="700" fill="#172F29">Iniciar evaluación</text><rect x="52" y="385" width="286" height="132" rx="18" fill="#FEFFFA" stroke="#E4F0E8" stroke-width="2"/><text x="72" y="416" font-size="15" font-weight="700" fill="#172F29">Resumen del aula</text><text x="72" y="459" font-size="26" font-weight="800" fill="#135F53">28</text><text x="147" y="459" font-size="26" font-weight="800" fill="#135F53">46</text><text x="238" y="459" font-size="26" font-weight="800" fill="#135F53">6</text><text x="72" y="480" font-size="9" fill="#526860">Estudiantes</text><text x="147" y="480" font-size="9" fill="#526860">Realizadas</text><text x="238" y="480" font-size="9" fill="#526860">Pendientes</text><rect x="52" y="536" width="286" height="123" rx="18" fill="#FEFFFA" stroke="#E4F0E8" stroke-width="2"/><text x="72" y="568" font-size="15" font-weight="700" fill="#172F29">Próximas evaluaciones</text><circle cx="76" cy="596" r="5" fill="#135F53"/><text x="90" y="600" font-size="11" fill="#526860">Hoy · Grupo A</text><circle cx="76" cy="624" r="5" fill="#135F53"/><text x="90" y="628" font-size="11" fill="#526860">5 dic · Grupo B</text><rect x="29" y="680" width="332" height="57" rx="0 0 38 38" fill="#E4F0E8"/><circle cx="76" cy="704" r="9" fill="#135F53"/><circle cx="157" cy="704" r="9" fill="#70847C"/><circle cx="238" cy="704" r="9" fill="#70847C"/><circle cx="319" cy="704" r="9" fill="#70847C"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 740" width="360" height="740">
+  <defs>
+    
+    <clipPath id="screen-clip">
+      <rect x="14" y="14" width="332" height="712" rx="36" ry="36" />
+    </clipPath>
+    
+    
+    <style>
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  
+  <rect x="4" y="4" width="352" height="732" rx="44" ry="44" fill="#182C25" />
+
+  
+  <g clip-path="url(#screen-clip)" class="font-sans">
+    
+    <rect x="14" y="14" width="332" height="712" fill="#F5F6F1" />
+
+    
+    <circle cx="180" cy="40" r="9" fill="#182C25" />
+
+    
+    <g fill="#182C25">
+      <rect x="38" y="76" width="22" height="2.8" rx="1.4" />
+      <rect x="38" y="83" width="22" height="2.8" rx="1.4" />
+      <rect x="38" y="90" width="22" height="2.8" rx="1.4" />
+      <text x="74" y="90" font-size="17" font-weight="700" letter-spacing="-0.3">Lectorómetro</text>
+    </g>
+
+    
+    <text x="38" y="132" font-size="11" font-weight="700" fill="#182C25" letter-spacing="0.8">AULA · 2 DIC 2026</text>
+
+    
+    <rect x="36" y="150" width="288" height="196" rx="22" fill="#135D4B" />
+    <text x="58" y="182" font-size="12" font-weight="600" fill="#E3ECC2">Fluidez lectora</text>
+    
+    <text x="58" y="218" font-size="25" font-weight="800" fill="#FFFFFF" letter-spacing="-0.5">Cada lectura</text>
+    <text x="58" y="246" font-size="25" font-weight="800" fill="#FFFFFF" letter-spacing="-0.5">cuenta</text>
+    
+    <text x="58" y="272" font-size="12" font-weight="400" fill="#D5E4DC">Evalúe y consulte el progreso.</text>
+
+    
+    <rect x="58" y="290" width="136" height="38" rx="19" fill="#E3ECC2" />
+    <text x="126" y="313" font-size="12.5" font-weight="700" fill="#182C25" text-anchor="middle">Iniciar evaluación</text>
+
+    
+    <rect x="36" y="362" width="288" height="130" rx="20" fill="#F9FAF6" stroke="#E2E8E1" stroke-width="1.5" />
+    <text x="58" y="392" font-size="14.5" font-weight="700" fill="#182C25">Resumen del aula</text>
+
+    
+    <g fill="#135D4B">
+      <text x="58" y="432" font-size="23" font-weight="800">28</text>
+      <text x="58" y="452" font-size="10.5" font-weight="500" fill="#5C6B64">Estudiantes</text>
+
+      <text x="136" y="432" font-size="23" font-weight="800">46</text>
+      <text x="136" y="452" font-size="10.5" font-weight="500" fill="#5C6B64">Realizadas</text>
+
+      <text x="218" y="432" font-size="23" font-weight="800">6</text>
+      <text x="218" y="452" font-size="10.5" font-weight="500" fill="#5C6B64">Pendientes</text>
+    </g>
+
+    
+    <rect x="36" y="508" width="288" height="126" rx="20" fill="#F9FAF6" stroke="#E2E8E1" stroke-width="1.5" />
+    <text x="58" y="538" font-size="14.5" font-weight="700" fill="#182C25">Próximas evaluaciones</text>
+
+    
+    <circle cx="63" cy="568" r="4.5" fill="#135D4B" />
+    <text x="78" y="572" font-size="12" font-weight="500" fill="#4A5952">Hoy · Grupo A</text>
+
+    <circle cx="63" cy="596" r="4.5" fill="#135D4B" />
+    <text x="78" y="600" font-size="12" font-weight="500" fill="#4A5952">5 dic · Grupo B</text>
+
+    
+    <rect x="14" y="654" width="332" height="72" fill="#E3ECE6" />
+    <circle cx="72" cy="686" r="9" fill="#135D4B" />
+    <circle cx="144" cy="686" r="9" fill="#6F7D77" />
+    <circle cx="216" cy="686" r="9" fill="#6F7D77" />
+    <circle cx="288" cy="686" r="9" fill="#6F7D77" />
+  </g>
+</svg>
